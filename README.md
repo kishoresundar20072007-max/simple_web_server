@@ -107,9 +107,7 @@ Testing the webserver.
 </html>
 ```
 # OUTPUT:
-![alt text](<../Screenshot 2026-12-04 084806.png>)
-
-
+![alt text](web.png)
 
 # RESULT:
 The program for implementing simple webserver is executed successfully.
